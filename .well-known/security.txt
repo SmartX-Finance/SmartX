@@ -1,0 +1,7 @@
+# How to report a security problem in SmartX Finance (RFC 9116).
+# Please report privately. Never open a public issue for a security problem.
+Contact: mailto:hello@smartx.finance
+Expires: 2027-11-30T23:00:00.000Z
+Policy: https://github.com/SmartX-Finance/.github/blob/main/SECURITY.md
+Canonical: https://smartx.finance/.well-known/security.txt
+Preferred-Languages: en
