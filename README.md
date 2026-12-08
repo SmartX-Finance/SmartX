@@ -1,7 +1,8 @@
 # SmartX website
 
 The source of **[smartx.finance](https://smartx.finance/)**, the live website for SmartX Finance:
-an AI assistant for your crypto wallet that never holds your keys.
+an AI assistant for your Bitcoin assets that never holds your keys. It runs today on
+Stacks, one of Bitcoin's layers.
 
 The app itself is at [app.smartx.finance](https://app.smartx.finance/) and is not in this
 repository. The live website is smartx.finance; any other copy of these files is not maintained.
